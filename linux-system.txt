@@ -1,0 +1,28 @@
+Check current logged-in user : whoami
+
+Check active users and what they are doing : who
+
+View login history : last
+
+Display system info, hostname & uptime : uname -a
+
+Hostname : hostname
+
+Create groups: developers & qa : sudo groupadd developers
+                                 sudo groupadd qa
+
+Create users and assign groups : sudo useradd -m -G developers aman
+                                 sudo useradd -m -G developers ritu
+                                 sudo useradd -m -G qa karan
+
+Set passwords: id aman
+               id ritu
+               id karan
+
+Remove user ritu : who | grep ritu
+
+Delete user + home directory : sudo userdel -r ritu
+
+Verify deletion : id ritu
+
+Expected output: id: ‘ritu’: no such user
